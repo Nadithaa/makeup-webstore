@@ -1,6 +1,6 @@
 /**
  * QuestionEngine.js
- * Generic engine — works for ALL categories.
+ * Generic engine - works for ALL categories.
  * Handles both question types: 'yesno' and 'multichoice'
  */
 
@@ -49,8 +49,8 @@ class QuestionEngine {
       <div class="result-card">
         <h2>Your Recommendations</h2>
         <p>Based on your answers: <strong>${this.answers.join(', ')}</strong></p>
-        <p class="placeholder-note">🛍️ Shopify product suggestions will appear here.</p>
-        <a href="../index.html" class="btn-back">← Try Another Category</a>
+        <p class="placeholder-note">Shopify product suggestions will appear here.</p>
+        <a href="../index.html" class="btn-back">Back to Categories</a>
       </div>
     `;
   }
