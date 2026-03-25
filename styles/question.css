@@ -1,0 +1,88 @@
+/* question.css — Question page styles */
+
+.question-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  box-shadow: 0 4px 20px rgba(212,96,122,0.10);
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+.question-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3a3a3a;
+  margin-bottom: 36px;
+  line-height: 1.5;
+}
+
+.options {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  background: #fff0f3;
+  border: 2px solid #f0b8c4;
+  border-radius: 12px;
+  padding: 16px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #c0445e;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  min-width: 120px;
+}
+
+.option-btn:hover {
+  background: #d4607a;
+  color: #fff;
+  border-color: #d4607a;
+}
+
+/* Progress Bar */
+.progress-track {
+  background: #f5d0d8;
+  border-radius: 99px;
+  height: 8px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: #d4607a;
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 0.8rem;
+  color: #aaa;
+  display: block;
+  margin-bottom: 32px;
+}
+
+/* Result Card */
+.result-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  box-shadow: 0 4px 20px rgba(212,96,122,0.10);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.result-card h2 { color: #c0445e; margin-bottom: 16px; }
+.placeholder-note { color: #aaa; font-style: italic; margin: 20px 0; }
+
+.btn-back {
+  display: inline-block;
+  margin-top: 24px;
+  color: #d4607a;
+  text-decoration: none;
+  font-weight: 600;
+}

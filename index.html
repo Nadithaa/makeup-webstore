@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_PLACEHOLDER: update title and description when SEO phase begins -->
+  <title>Makeup Match | Find Your Perfect Makeup</title>
+  <meta name="description" content="Answer a few simple questions and find your perfect makeup match." />
+  <link rel="stylesheet" href="styles/global.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">✨ MakeupMatch</div>
+  </header>
+
+  <main>
+    <h1>What are you looking for today?</h1>
+    <p class="subtitle">Pick a category to get started</p>
+
+    <div class="category-grid" id="categoryGrid">
+      <!-- CategoryCards injected by JS -->
+    </div>
+  </main>
+
+  <script src="components/CategoryCard.js"></script>
+  <script src="engine/QuestionEngine.js"></script>
+  <script>
+    const categories = [
+      { label: "Foundation", icon: "🫧", page: "pages/foundation.html" },
+      { label: "Lipstick",   icon: "💄", page: "pages/lipstick.html" },
+      { label: "Eyeshadow",  icon: "👁️", page: "pages/eyeshadow.html" },
+      { label: "Blush",      icon: "🌸", page: "pages/blush.html" },
+      { label: "Skincare",   icon: "🧴", page: "pages/skincare.html" }
+    ];
+    renderCategoryGrid(categories, 'categoryGrid');
+  </script>
+</body>
+</html>

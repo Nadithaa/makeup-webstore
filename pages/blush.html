@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_PLACEHOLDER -->
+  <title>Blush Finder | MakeupMatch</title>
+  <link rel="stylesheet" href="../styles/global.css" />
+  <link rel="stylesheet" href="../styles/question.css" />
+</head>
+<body>
+  <header><a href="../index.html" class="logo">✨ MakeupMatch</a></header>
+  <main>
+    <div id="progressBar"></div>
+    <div id="questionContainer"></div>
+  </main>
+  <script src="../data/blush.js"></script>
+  <script src="../components/ProgressBar.js"></script>
+  <script src="../engine/QuestionEngine.js"></script>
+  <script>
+    const engine = new QuestionEngine(blushFlow, 'questionContainer');
+    engine.start();
+  </script>
+</body>
+</html>
